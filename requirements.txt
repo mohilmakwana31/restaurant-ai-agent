@@ -1,0 +1,17 @@
+langchain 
+langchain-community 
+pgvector 
+psycopg2-binary 
+pypdf 
+jina 
+documents 
+langchain-openai 
+redis 
+langchain-redis
+plotly
+streamlit
+redis
+langchain-redis
+loguru
+python-dotenv
+PyPDF2
